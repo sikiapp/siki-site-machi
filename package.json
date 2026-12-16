@@ -1,0 +1,37 @@
+{
+  "name": "siki-site-machi",
+  "version": "1.0.0",
+  "description": "Siki site plugin for まちBBS (machi.to)",
+  "private": true,
+  "main": "dist/index.js",
+  "license": "MIT",
+  "siki": {
+    "type": "site",
+    "id": "machi",
+    "apiVersion": 1,
+    "title": "まちBBS",
+    "description": "まちBBSの各地域の板とスレッド、過去ログ倉庫を閲覧し、スレッドにレスを書き込む",
+    "domains": [
+      "machi.to"
+    ],
+    "post": {
+      "reply": true
+    },
+    "homepage": "https://machi.to/",
+    "repository": "https://github.com/romtenma/siki-site-machi"
+  },
+  "scripts": {
+    "build": "esbuild src/index.ts --bundle --platform=node --format=cjs --target=node20 --outfile=dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test \"test/**/*.test.ts\"",
+    "validate": "npm run build && siki-site validate",
+    "pack": "npm run build && siki-site pack"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "esbuild": "^0.28.2",
+    "siki-site-plugin-sdk": "file:./tools/siki-site-plugin-sdk",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
