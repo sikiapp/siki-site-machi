@@ -18,7 +18,7 @@
       "reply": true
     },
     "homepage": "https://machi.to/",
-    "repository": "https://github.com/romtenma/siki-site-machi"
+    "repository": "https://github.com/sikiapp/siki-site-machi"
   },
   "scripts": {
     "build": "esbuild src/index.ts --bundle --platform=node --format=cjs --target=node20 --outfile=dist/index.js",
