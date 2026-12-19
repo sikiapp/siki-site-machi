@@ -1,6 +1,6 @@
 {
   "name": "siki-site-machi",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Siki site plugin for まちBBS (machi.to)",
   "private": true,
   "main": "dist/index.js",
@@ -9,10 +9,14 @@
     "type": "site",
     "id": "machi",
     "apiVersion": 1,
+    "apiLevel": 2,
     "title": "まちBBS",
     "description": "まちBBSの各地域の板とスレッド、過去ログ倉庫を閲覧し、スレッドにレスを書き込む",
     "domains": [
       "machi.to"
+    ],
+    "bbsmenu": [
+      "https://machi.to/bbsmenu.html"
     ],
     "post": {
       "reply": true
@@ -28,7 +32,7 @@
     "pack": "npm run build && siki-site pack"
   },
   "devDependencies": {
-    "@romtenma/siki-site-plugin-sdk": "^1.1.0",
+    "@romtenma/siki-site-plugin-sdk": "^1.2.0",
     "@types/node": "^20.19.43",
     "esbuild": "^0.28.2",
     "tsx": "^4.23.15",
